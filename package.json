@@ -1,0 +1,29 @@
+{
+  "name": "xflame",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xth0eyes/xflame.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/xth0eyes/xflame/issues"
+  },
+  "homepage": "https://github.com/xth0eyes/xflame#readme",
+  "dependencies": {
+    "eventemitter3": "^5.0.4",
+    "fastify": "^5.12.10",
+    "grammy": "^1.48.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12"
+  }
+}
