@@ -2,7 +2,7 @@ import { EventEmitter } from "eventemitter3";
 import { fastify as fast, FastifyInstance } from "fastify";
 import { Bot } from "grammy";
 import { Update } from "grammy/types";
-import { XFlameConstructorOptions, XFlameEvents } from "./interfaces";
+import { XFlameConstructorOptions, XFlameEvents } from "./interfaces.js";
 
 export class XFlame extends EventEmitter {
     private xoptions: XFlameConstructorOptions;
@@ -42,6 +42,7 @@ export class XFlame extends EventEmitter {
                 super.emit("message", msg.update);
             }
         });
+        this.bot?.start({ drop_pending_updates: true });
     }
 
     private getWebhookUpdates(): void {

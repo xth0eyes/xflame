@@ -1,23 +1,16 @@
 {
   "name": "xflamecore",
-  "version": "1.0.2",
+  "version": "1.0.5",
   "description": "",
-  "main": "./dist/index.cjs",
-  "module": "./dist/index.mjs",
+  "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
   "exports": {
     ".": {
-      "import": {
-        "types": "./dist/index.d.mts",
-        "default": "./dist/index.mjs"
-      },
-      "require": {
-        "types": "./dist/index.d.cts",
-        "default": "./dist/index.cjs"
-      }
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "default": "./dist/index.js"
     }
   },
-  "files": ["dist"],
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
   },
@@ -25,10 +18,10 @@
     "type": "git",
     "url": "git+https://github.com/xth0eyes/xflame.git"
   },
-  "keywords": [],
+  "keywords": ["npm", "typescript", "xflame", "xflamecore", "webhook", "api", "long-polling"],
   "author": "",
   "license": "ISC",
-  "type": "commonjs",
+  "type": "module",
   "bugs": {
     "url": "https://github.com/xth0eyes/xflame/issues"
   },
@@ -40,5 +33,6 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.12"
-  }
+  },
+  "files": ["dist"]
 }
